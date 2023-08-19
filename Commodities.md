@@ -13,7 +13,7 @@ pantries.
 
 ## Create a Commodity
 
-**Endpoint:** `POST /v1/commodities` (application/json)
+**Endpoint:** `POST /v1/commodities` *(application/json)*
 
 **Request Body:**
 
@@ -21,7 +21,7 @@ pantries.
 |-----------|--------|--------------------------------------------------------------------------------------------|
 | .label    | string | Required. Denotes the human-readable label associated with the commodity. Cannot be blank. |
 
-**Response Body:** (application/json)
+**Response Body:** *(application/json)*
 
 | Key              | Type          | Description                                                     |
 |------------------|---------------|-----------------------------------------------------------------|
@@ -43,9 +43,9 @@ pantries.
 
 ## List Commodities
 
-**Endpoint:** `GET /v1/commodities` (application/json)
+**Endpoint:** `GET /v1/commodities` *(application/json)*
 
-**Response Body:** (application/json)
+**Response Body:** *(application/json)*
 
 | Key                  | Type          | Description                                                                        |
 |----------------------|---------------|------------------------------------------------------------------------------------|
@@ -66,13 +66,13 @@ pantries.
 
 ## Retrieve a Commodity
 
-**Endpoint:** `GET /v1/commodities/:commodity` (application/json)
+**Endpoint:** `GET /v1/commodities/:commodity` *(application/json)*
 
 | Parameter  | Type          | Description                                         |
 |------------|---------------|-----------------------------------------------------|
 | :commodity | string (UUID) | The unique identifier of the commodity in question. |
 
-**Response Body:** (application/json)
+**Response Body:** *(application/json)*
 
 | Key                  | Type          | Description                                                                   |
 |----------------------|---------------|-------------------------------------------------------------------------------|
@@ -97,7 +97,7 @@ pantries.
 
 ## Modify a Commodity
 
-**Endpoint:** `PATCH /v1/commodities/:commodity` (application/json)
+**Endpoint:** `PATCH /v1/commodities/:commodity` *(application/json)*
 
 | Parameter  | Type          | Description                                         |
 |------------|---------------|-----------------------------------------------------|
@@ -109,7 +109,7 @@ pantries.
 |-----------|--------|--------------------------------------------------------------------------|
 | .label    | string | Optional. Denotes the commodity's human-readable label. Cannot be blank. |
 
-**Response Body:** (application/json)
+**Response Body:** *(application/json)*
 
 | Key              | Type          | Description                                                        |
 |------------------|---------------|--------------------------------------------------------------------|
@@ -132,13 +132,13 @@ pantries.
 
 ## Delete a Commodity
 
-**Endpoint:** `DELETE /v1/commodities/:commodity` (application/json)
+**Endpoint:** `DELETE /v1/commodities/:commodity` *(application/json)*
 
 | Parameter  | Type          | Description                                         |
 |------------|---------------|-----------------------------------------------------|
 | :commodity | string (UUID) | The unique identifier of the commodity in question. |
 
-**Response Body:** (application/json)
+**Response Body:** *(application/json)*
 
 | Key              | Type          | Description                                                        |
 |------------------|---------------|--------------------------------------------------------------------|

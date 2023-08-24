@@ -4,7 +4,7 @@ Each cookbook has its own pantry, which essentially is a list of all the
 commodities that can be used as a product or ingredients in a cookbook's
 recipes.
 
-# List Pantry Contents
+## List Pantry Contents
 
 **Endpoint:** `GET /v1/cookbooks/:cookbook/pantry` *(application/json)*
 
@@ -33,7 +33,7 @@ recipes.
 | 500  | error  | Internal server error. |
 | 503  | error  | Database malfunction.  |
 
-# Add Commodity to Pantry
+## Add Commodity to Pantry
 
 **Endpoint:** `PUT /v1/cookbooks/:cookbook/pantry/:commodity` *(application/json)*
 
@@ -62,7 +62,7 @@ recipes.
 | 500  | error  | Internal server error.           |
 | 503  | error  | Database malfunction.            |
 
-# Remove Commodity from Pantry
+## Remove Commodity from Pantry
 
 **Endpoint:** `DELETE /v1/cookbooks/:cookbook/pantry/:commodity` *(application/json)*
 
